@@ -472,7 +472,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 760,
+				"value": 785,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -1778,7 +1778,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 670,
+				"value": 695,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -3012,7 +3012,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 690,
+				"value": 715,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -4221,7 +4221,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 805,
+				"value": 830,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -5425,7 +5425,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 735,
+				"value": 760,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -6647,7 +6647,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 670,
+				"value": 695,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -7910,7 +7910,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -9066,7 +9066,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 670,
+				"value": 695,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -10300,7 +10300,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 805,
+				"value": 830,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -11511,7 +11511,7 @@
 		},
 		"starting_stats": {
 			"max_move_speed": {
-				"value": 6.7,
+				"value": 6.5,
 				"display_stat_name": "EMaxMoveSpeed"
 			},
 			"sprint_speed": {
@@ -11535,7 +11535,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 805,
+				"value": 830,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -12770,7 +12770,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 670,
+				"value": 695,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -14105,7 +14105,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -15387,7 +15387,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 805,
+				"value": 830,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -16585,7 +16585,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 670,
+				"value": 695,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -17777,7 +17777,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -18996,7 +18996,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 855,
+				"value": 880,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -20251,7 +20251,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 760,
+				"value": 785,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -21569,7 +21569,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 690,
+				"value": 715,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -22370,7 +22370,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -23659,7 +23659,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 740,
+				"value": 765,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -23687,7 +23687,7 @@
 				"display_stat_name": "EBaseHealthRegen"
 			},
 			"stamina_regen_per_second": {
-				"value": 0.222222,
+				"value": 0.190476,
 				"display_stat_name": "EStaminaRegenPerSecond"
 			},
 			"ability_resource_max": {
@@ -24891,7 +24891,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 670,
+				"value": 695,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -26082,7 +26082,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -27459,7 +27459,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -28259,7 +28259,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -29049,7 +29049,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -29844,7 +29844,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -30642,7 +30642,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -31853,7 +31853,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -32658,7 +32658,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -33851,7 +33851,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 670,
+				"value": 695,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -34658,7 +34658,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -36236,7 +36236,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -37019,7 +37019,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -38290,7 +38290,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -39098,7 +39098,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -40337,7 +40337,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 670,
+				"value": 695,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -41150,7 +41150,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -41954,7 +41954,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -43112,7 +43112,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 605,
+				"value": 630,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -44416,7 +44416,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 690,
+				"value": 715,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -45696,7 +45696,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 750,
+				"value": 775,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -46919,7 +46919,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 735,
+				"value": 760,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -48184,7 +48184,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 625,
+				"value": 650,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -50180,7 +50180,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 690,
+				"value": 715,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -50984,7 +50984,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -51785,7 +51785,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -53017,7 +53017,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 750,
+				"value": 775,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -53817,7 +53817,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -56650,7 +56650,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 670,
+				"value": 695,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -57912,7 +57912,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 705,
+				"value": 730,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -59115,7 +59115,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 670,
+				"value": 695,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -60400,7 +60400,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 625,
+				"value": 650,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -61674,7 +61674,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 760,
+				"value": 785,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -62936,7 +62936,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 630,
+				"value": 655,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -63731,7 +63731,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -65738,7 +65738,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 735,
+				"value": 760,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -66950,7 +66950,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -68219,7 +68219,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 650,
+				"value": 675,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -69531,7 +69531,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 670,
+				"value": 695,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {
@@ -70777,7 +70777,7 @@
 				"display_stat_name": "EHeavyMeleeDamage"
 			},
 			"max_health": {
-				"value": 715,
+				"value": 740,
 				"display_stat_name": "EMaxHealth"
 			},
 			"weapon_power": {

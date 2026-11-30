@@ -18206,7 +18206,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 4.98,
+			"bullet_damage": 5.18,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -18269,10 +18269,10 @@
 			"shots_per_second_with_reload": 8.104125736738704,
 			"bullets_per_second": 11.904761904761903,
 			"bullets_per_second_with_reload": 8.104125736738704,
-			"damage_per_second": 59.285714285714285,
-			"damage_per_second_with_reload": 40.358546168958746,
-			"damage_per_shot": 4.98,
-			"damage_per_magazine": 328.68
+			"damage_per_second": 61.66666666666666,
+			"damage_per_second_with_reload": 41.979371316306484,
+			"damage_per_shot": 5.18,
+			"damage_per_magazine": 341.88
 		}
 	},
 	{
@@ -23523,7 +23523,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 6.8,
+			"bullet_damage": 7.07,
 			"bullet_gravity_scale": 0.1,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -23592,10 +23592,10 @@
 			"shots_per_second_with_reload": 4.9667846278015775,
 			"bullets_per_second": 7.558578987150416,
 			"bullets_per_second_with_reload": 4.9667846278015775,
-			"damage_per_second": 51.398337112622826,
-			"damage_per_second_with_reload": 33.77413546905073,
-			"damage_per_shot": 6.8,
-			"damage_per_magazine": 272
+			"damage_per_second": 53.43915343915344,
+			"damage_per_second_with_reload": 35.115167318557155,
+			"damage_per_shot": 7.07,
+			"damage_per_magazine": 282.8
 		}
 	},
 	{
@@ -25306,7 +25306,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 12.6,
+			"bullet_damage": 13.1,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -25373,10 +25373,10 @@
 			"shots_per_second_with_reload": 2.547770700636943,
 			"bullets_per_second": 3.8095238095238093,
 			"bullets_per_second_with_reload": 2.547770700636943,
-			"damage_per_second": 47.99999999999999,
-			"damage_per_second_with_reload": 32.10191082802548,
-			"damage_per_shot": 12.6,
-			"damage_per_magazine": 252
+			"damage_per_second": 49.9047619047619,
+			"damage_per_second_with_reload": 33.375796178343954,
+			"damage_per_shot": 13.1,
+			"damage_per_magazine": 262
 		}
 	},
 	{
@@ -27258,7 +27258,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 6.08,
+			"bullet_damage": 6.32,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -27328,10 +27328,10 @@
 			"shots_per_second_with_reload": 3.7931034482758625,
 			"bullets_per_second": 4.761904761904762,
 			"bullets_per_second_with_reload": 3.7931034482758625,
-			"damage_per_second": 28.952380952380953,
-			"damage_per_second_with_reload": 23.062068965517245,
-			"damage_per_shot": 6.08,
-			"damage_per_magazine": 401.28000000000003
+			"damage_per_second": 30.095238095238095,
+			"damage_per_second_with_reload": 23.972413793103453,
+			"damage_per_shot": 6.32,
+			"damage_per_magazine": 417.12
 		}
 	},
 	{
@@ -31635,7 +31635,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 10.8,
+			"bullet_damage": 11.23,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -31702,10 +31702,10 @@
 			"shots_per_second_with_reload": 3.9647275958712145,
 			"bullets_per_second": 5.830903790087464,
 			"bullets_per_second_with_reload": 3.9647275958712145,
-			"damage_per_second": 62.973760932944614,
-			"damage_per_second_with_reload": 42.81905803540912,
-			"damage_per_shot": 10.8,
-			"damage_per_magazine": 313.20000000000005
+			"damage_per_second": 65.48104956268223,
+			"damage_per_second_with_reload": 44.52389090163374,
+			"damage_per_shot": 11.23,
+			"damage_per_magazine": 325.67
 		}
 	},
 	{
@@ -37334,7 +37334,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 5.5,
+			"bullet_damage": 5.72,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -37401,10 +37401,10 @@
 			"shots_per_second_with_reload": 5.060918462980319,
 			"bullets_per_second": 9.523809523809524,
 			"bullets_per_second_with_reload": 5.060918462980319,
-			"damage_per_second": 52.38095238095238,
-			"damage_per_second_with_reload": 27.835051546391753,
-			"damage_per_shot": 5.5,
-			"damage_per_magazine": 148.5
+			"damage_per_second": 54.476190476190474,
+			"damage_per_second_with_reload": 28.948453608247423,
+			"damage_per_shot": 5.72,
+			"damage_per_magazine": 154.44
 		}
 	},
 	{
@@ -39623,6 +39623,9 @@
 				"postvalue_label": "Damage Per Second",
 				"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/icons/icons/properties/damage_magic_color.svg"
 			},
+			"MinEffectivenessPercent": {
+				"value": "25"
+			},
 			"TickRate": {
 				"value": "0.1"
 			},
@@ -39644,9 +39647,6 @@
 			},
 			"CameraDistance": {
 				"value": "250"
-			},
-			"MinSlowPercent": {
-				"value": "24"
 			},
 			"MaxSlowPercent": {
 				"value": "16",
@@ -39763,7 +39763,7 @@
 			"CITADEL_ABILITY_BEHAVIOR_REQUIRE_ABILITY_BUTTON_TO_CANCEL"
 		],
 		"description": {
-			"desc": "Shoot freezing cold energy out in front of you, <span class=\"highlight\">damaging targets</span> and progressively reducing their <span class=\"highlight\">movement and fire rate</span> the longer you sustain the beam on them. You have reduced move speed while using Arctic Beam. The beam may also claim Souls.",
+			"desc": "Shoot freezing cold energy out in front of you, <span class=\"highlight\">damaging targets</span> and progressively increasing your damage and reducing their <span class=\"highlight\">movement and fire rate</span> the longer you sustain the beam on them. You have reduced move speed while using Arctic Beam. The beam may also claim Souls.",
 			"quip": "Apply an escalating slow",
 			"t1_desc": "<span class=\"highlight\">-20.0%</span> to Fire Rate and Move Speed",
 			"t2_desc": "<span class=\"highlight\">+20.0</span> DPS and increased Spirit Scaling",
@@ -39772,7 +39772,7 @@
 		"tooltip_details": {
 			"info_sections": [
 				{
-					"loc_string": "Shoot freezing cold energy out in front of you, <span class=\"highlight\">damaging targets</span> and progressively reducing their <span class=\"highlight\">movement and fire rate</span> the longer you sustain the beam on them. You have reduced move speed while using Arctic Beam. The beam may also claim Souls.",
+					"loc_string": "Shoot freezing cold energy out in front of you, <span class=\"highlight\">damaging targets</span> and progressively increasing your damage and reducing their <span class=\"highlight\">movement and fire rate</span> the longer you sustain the beam on them. You have reduced move speed while using Arctic Beam. The beam may also claim Souls.",
 					"properties_block": [
 						{
 							"properties": [
@@ -41268,7 +41268,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 8.46,
+			"bullet_damage": 8.8,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -41334,10 +41334,10 @@
 			"shots_per_second_with_reload": 3.9647275958712145,
 			"bullets_per_second": 5.830903790087464,
 			"bullets_per_second_with_reload": 3.9647275958712145,
-			"damage_per_second": 49.32944606413995,
-			"damage_per_second_with_reload": 33.54159546107048,
-			"damage_per_shot": 8.46,
-			"damage_per_magazine": 245.34000000000003
+			"damage_per_second": 51.311953352769684,
+			"damage_per_second_with_reload": 34.88960284366669,
+			"damage_per_shot": 8.8,
+			"damage_per_magazine": 255.20000000000002
 		}
 	},
 	{
@@ -43051,7 +43051,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 14.8,
+			"bullet_damage": 15.39,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -43118,10 +43118,10 @@
 			"shots_per_second_with_reload": 1.8327605956471935,
 			"bullets_per_second": 2.7210884353741496,
 			"bullets_per_second_with_reload": 1.8327605956471935,
-			"damage_per_second": 40.27210884353742,
-			"damage_per_second_with_reload": 27.124856815578465,
-			"damage_per_shot": 14.8,
-			"damage_per_magazine": 236.8
+			"damage_per_second": 41.87755102040816,
+			"damage_per_second_with_reload": 28.20618556701031,
+			"damage_per_shot": 15.39,
+			"damage_per_magazine": 246.24
 		}
 	},
 	{
@@ -44866,7 +44866,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 2.82,
+			"bullet_damage": 2.93,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -44933,10 +44933,10 @@
 			"shots_per_second_with_reload": 3.207184092366902,
 			"bullets_per_second": 21.164021164021165,
 			"bullets_per_second_with_reload": 12.828736369467608,
-			"damage_per_second": 59.682539682539684,
-			"damage_per_second_with_reload": 36.17703656189865,
-			"damage_per_shot": 11.28,
-			"damage_per_magazine": 282
+			"damage_per_second": 62.01058201058201,
+			"damage_per_second_with_reload": 37.588197562540095,
+			"damage_per_shot": 11.72,
+			"damage_per_magazine": 293
 		}
 	},
 	{
@@ -46900,7 +46900,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 1.84,
+			"bullet_damage": 1.91,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -46968,10 +46968,10 @@
 			"shots_per_second_with_reload": 2.2346368715083798,
 			"bullets_per_second": 42.857142857142854,
 			"bullets_per_second_with_reload": 20.111731843575416,
-			"damage_per_second": 78.85714285714286,
-			"damage_per_second_with_reload": 37.005586592178766,
-			"damage_per_shot": 16.560000000000002,
-			"damage_per_magazine": 198.72000000000003
+			"damage_per_second": 81.85714285714285,
+			"damage_per_second_with_reload": 38.41340782122904,
+			"damage_per_shot": 17.189999999999998,
+			"damage_per_magazine": 206.27999999999997
 		},
 		"use_custom_crosshair_settings": true,
 		"custom_crosshair_settings": {
@@ -51355,7 +51355,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 23.51,
+			"bullet_damage": 24.45,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -51421,10 +51421,10 @@
 			"shots_per_second_with_reload": 1.328125,
 			"bullets_per_second": 1.6666666666666667,
 			"bullets_per_second_with_reload": 1.328125,
-			"damage_per_second": 39.18333333333334,
-			"damage_per_second_with_reload": 31.224218750000002,
-			"damage_per_shot": 23.51,
-			"damage_per_magazine": 399.67
+			"damage_per_second": 40.75,
+			"damage_per_second_with_reload": 32.47265625,
+			"damage_per_shot": 24.45,
+			"damage_per_magazine": 415.65
 		}
 	},
 	{
@@ -53074,7 +53074,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": false,
-			"bullet_damage": 4.8,
+			"bullet_damage": 4.99,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -53142,10 +53142,10 @@
 			"shots_per_second_with_reload": 1.167883211678832,
 			"bullets_per_second": 10.884353741496598,
 			"bullets_per_second_with_reload": 7.007299270072992,
-			"damage_per_second": 52.24489795918367,
-			"damage_per_second_with_reload": 33.63503649635036,
-			"damage_per_shot": 28.799999999999997,
-			"damage_per_magazine": 288
+			"damage_per_second": 54.31292517006803,
+			"damage_per_second_with_reload": 34.96642335766423,
+			"damage_per_shot": 29.94,
+			"damage_per_magazine": 299.40000000000003
 		}
 	},
 	{
@@ -53307,7 +53307,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": false,
-			"bullet_damage": 4.53,
+			"bullet_damage": 4.71,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -53375,10 +53375,10 @@
 			"shots_per_second_with_reload": 0.64882400648824,
 			"bullets_per_second": 9.523809523809524,
 			"bullets_per_second_with_reload": 7.78588807785888,
-			"damage_per_second": 43.142857142857146,
-			"damage_per_second_with_reload": 35.270072992700726,
-			"damage_per_shot": 54.36,
-			"damage_per_magazine": 434.88
+			"damage_per_second": 44.857142857142854,
+			"damage_per_second_with_reload": 36.67153284671532,
+			"damage_per_shot": 56.519999999999996,
+			"damage_per_magazine": 452.15999999999997
 		}
 	},
 	{
@@ -56497,7 +56497,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 4.28,
+			"bullet_damage": 4.45,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -56563,10 +56563,10 @@
 			"shots_per_second_with_reload": 1.2436404748445449,
 			"bullets_per_second": 13.333333333333332,
 			"bullets_per_second_with_reload": 8.705483323911814,
-			"damage_per_second": 57.06666666666666,
-			"damage_per_second_with_reload": 37.25946862634257,
-			"damage_per_shot": 29.96,
-			"damage_per_magazine": 329.56
+			"damage_per_second": 59.33333333333333,
+			"damage_per_second_with_reload": 38.739400791407576,
+			"damage_per_shot": 31.150000000000002,
+			"damage_per_magazine": 342.65000000000003
 		}
 	},
 	{
@@ -58169,7 +58169,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 4.45,
+			"bullet_damage": 4.63,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -58237,10 +58237,10 @@
 			"shots_per_second_with_reload": 6.445941986522121,
 			"bullets_per_second": 13.60544217687075,
 			"bullets_per_second_with_reload": 6.445941986522121,
-			"damage_per_second": 60.544217687074834,
-			"damage_per_second_with_reload": 28.684441840023442,
-			"damage_per_shot": 4.45,
-			"damage_per_magazine": 146.85
+			"damage_per_second": 62.993197278911566,
+			"damage_per_second_with_reload": 29.844711397597422,
+			"damage_per_shot": 4.63,
+			"damage_per_magazine": 152.79
 		}
 	},
 	{
@@ -60109,7 +60109,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": false,
-			"bullet_damage": 10.34,
+			"bullet_damage": 10.75,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -60176,10 +60176,10 @@
 			"shots_per_second_with_reload": 2.8776978417266186,
 			"bullets_per_second": 4.761904761904762,
 			"bullets_per_second_with_reload": 2.8776978417266186,
-			"damage_per_second": 49.238095238095234,
-			"damage_per_second_with_reload": 29.755395683453237,
-			"damage_per_shot": 10.34,
-			"damage_per_magazine": 206.8
+			"damage_per_second": 51.19047619047619,
+			"damage_per_second_with_reload": 30.93525179856115,
+			"damage_per_shot": 10.75,
+			"damage_per_magazine": 215
 		}
 	},
 	{
@@ -60341,7 +60341,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": false,
-			"bullet_damage": 42,
+			"bullet_damage": 43.68,
 			"bullet_gravity_scale": 0.2,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -60409,10 +60409,10 @@
 			"shots_per_second_with_reload": 0.6688963210702341,
 			"bullets_per_second": 0.7936507936507936,
 			"bullets_per_second_with_reload": 0.6688963210702341,
-			"damage_per_second": 33.33333333333333,
-			"damage_per_second_with_reload": 28.093645484949832,
-			"damage_per_shot": 42,
-			"damage_per_magazine": 420
+			"damage_per_second": 34.666666666666664,
+			"damage_per_second_with_reload": 29.217391304347824,
+			"damage_per_shot": 43.68,
+			"damage_per_magazine": 436.8
 		}
 	},
 	{
@@ -63536,7 +63536,7 @@
 				"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/icons/icons/properties/duration.svg"
 			},
 			"PulseDPS": {
-				"value": 70,
+				"value": 65,
 				"css_class": "tech_damage",
 				"scale_function": {
 					"class_name": "scale_function_tech_damage",
@@ -63549,7 +63549,7 @@
 				"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/icons/icons/properties/damage_magic_color.svg"
 			},
 			"Radius": {
-				"value": "12m",
+				"value": "11m",
 				"css_class": "distance",
 				"scale_function": {
 					"class_name": "scale_function_single_stat",
@@ -63562,7 +63562,7 @@
 				"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/icons/icons/properties/range.svg"
 			},
 			"HealthStealPctHero": {
-				"value": "90",
+				"value": "70",
 				"street_brawl_value": "58.5",
 				"css_class": "healing",
 				"scale_function": {
@@ -63652,7 +63652,7 @@
 		"description": {
 			"desc": "After charging for 2s, <span class=\"highlight\">release pulses that damage enemies and heal you</span> based on the damage done. <br>While channeling Last Stand you have greatly increased <span class=\"highlight\">bullet and spirit resist</span>.<br><br><span class=\"small_diminish\">Immune to fear while Last Stand is active.</span>",
 			"quip": "Emit pulses that steal health from enemies",
-			"t2_desc": "+50.0 DPS<br>-40.0s Cooldown",
+			"t2_desc": "+40.0 DPS<br>-40.0s Cooldown<br>+20% Hero Lifesteal",
 			"t3_desc": "+4s Duration<br>Unstoppable and +30% Resists while channeling"
 		},
 		"tooltip_details": {
@@ -63696,11 +63696,15 @@
 				"property_upgrades": [
 					{
 						"name": "PulseDPS",
-						"bonus": 50
+						"bonus": 40
 					},
 					{
 						"name": "AbilityCooldown",
 						"bonus": -40
+					},
+					{
+						"name": "HealthStealPctHero",
+						"bonus": "20"
 					}
 				]
 			},
@@ -65339,7 +65343,7 @@
 			"desc": "Deal weapon damage to summon cards of a random suit. Each card can be thrown, dealing damage and applying a different effect depending on its suit. Cards thrown fly towards the enemy or point under your crosshair. <br><br><span class=\"diminish\">Alt-cast to throw first card</span>",
 			"quip": "Throw homing cards",
 			"t2_desc": "+40 Damage and increased Spirit Scaling",
-			"t3_desc": "All suits are improved and higher chance for <span class=\"highlight\">Jokers</span>"
+			"t3_desc": "All suits are improved and higher chance for <span class=\"highlight\">Jokers</span><br>+8% Card Summon Rate"
 		},
 		"tooltip_details": {
 			"info_sections": [
@@ -65443,6 +65447,10 @@
 						"bonus": "0.5",
 						"scale_stat_filter": "ETechPower",
 						"upgrade_type": "EAddToScale"
+					},
+					{
+						"name": "CardResourceGenPctScale",
+						"bonus": "8"
 					},
 					{
 						"name": "ClubSlowPercent",
@@ -68200,7 +68208,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": false,
-			"bullet_damage": 5.31,
+			"bullet_damage": 5.52,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -68264,10 +68272,10 @@
 			"shots_per_second_with_reload": 1.5515903801396431,
 			"bullets_per_second": 11.904761904761905,
 			"bullets_per_second_with_reload": 7.757951900698216,
-			"damage_per_second": 63.21428571428571,
-			"damage_per_second_with_reload": 41.19472459270752,
-			"damage_per_shot": 26.549999999999997,
-			"damage_per_magazine": 318.59999999999997
+			"damage_per_second": 65.71428571428571,
+			"damage_per_second_with_reload": 42.82389449185415,
+			"damage_per_shot": 27.599999999999998,
+			"damage_per_magazine": 331.2
 		}
 	},
 	{
@@ -68431,7 +68439,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": false,
-			"bullet_damage": 50,
+			"bullet_damage": 52,
 			"bullet_gravity_scale": 1,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -68497,10 +68505,10 @@
 			"shots_per_second_with_reload": 0.7627118644067796,
 			"bullets_per_second": 0.9523809523809523,
 			"bullets_per_second_with_reload": 0.7627118644067796,
-			"damage_per_second": 47.61904761904761,
-			"damage_per_second_with_reload": 38.13559322033898,
-			"damage_per_shot": 50,
-			"damage_per_magazine": 450
+			"damage_per_second": 49.52380952380952,
+			"damage_per_second_with_reload": 39.66101694915254,
+			"damage_per_shot": 52,
+			"damage_per_magazine": 468
 		}
 	},
 	{
@@ -74066,7 +74074,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 16.5,
+			"bullet_damage": 17.16,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -74134,10 +74142,10 @@
 			"shots_per_second_with_reload": 1.8768328445747804,
 			"bullets_per_second": 2.7210884353741496,
 			"bullets_per_second_with_reload": 1.8768328445747804,
-			"damage_per_second": 44.89795918367347,
-			"damage_per_second_with_reload": 30.967741935483875,
-			"damage_per_shot": 16.5,
-			"damage_per_magazine": 264
+			"damage_per_second": 46.69387755102041,
+			"damage_per_second_with_reload": 32.20645161290323,
+			"damage_per_shot": 17.16,
+			"damage_per_magazine": 274.56
 		}
 	},
 	{
@@ -82582,7 +82590,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 7.31,
+			"bullet_damage": 7.6,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -82654,10 +82662,10 @@
 			"shots_per_second_with_reload": 2.4125452352231602,
 			"bullets_per_second": 3.9682539682539684,
 			"bullets_per_second_with_reload": 2.4125452352231602,
-			"damage_per_second": 29.007936507936506,
-			"damage_per_second_with_reload": 17.6357056694813,
-			"damage_per_shot": 7.31,
-			"damage_per_magazine": 87.72
+			"damage_per_second": 30.158730158730158,
+			"damage_per_second_with_reload": 18.33534378769602,
+			"damage_per_shot": 7.6,
+			"damage_per_magazine": 91.19999999999999
 		}
 	},
 	{
@@ -95104,7 +95112,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 12,
+			"bullet_damage": 12.48,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -95177,10 +95185,10 @@
 			"shots_per_second_with_reload": 3.2423669278573355,
 			"bullets_per_second": 5.05050505050505,
 			"bullets_per_second_with_reload": 3.2423669278573355,
-			"damage_per_second": 60.6060606060606,
-			"damage_per_second_with_reload": 38.90840313428802,
-			"damage_per_shot": 12,
-			"damage_per_magazine": 288
+			"damage_per_second": 63.03030303030303,
+			"damage_per_second_with_reload": 40.464739259659545,
+			"damage_per_shot": 12.48,
+			"damage_per_magazine": 299.52
 		}
 	},
 	{
@@ -98881,7 +98889,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 32,
+			"bullet_damage": 33.28,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 1.5,
@@ -98950,10 +98958,10 @@
 			"shots_per_second_with_reload": 1.435897435897436,
 			"bullets_per_second": 2,
 			"bullets_per_second_with_reload": 1.435897435897436,
-			"damage_per_second": 64,
-			"damage_per_second_with_reload": 45.94871794871795,
-			"damage_per_shot": 32,
-			"damage_per_magazine": 448
+			"damage_per_second": 66.56,
+			"damage_per_second_with_reload": 47.78666666666667,
+			"damage_per_shot": 33.28,
+			"damage_per_magazine": 465.92
 		}
 	},
 	{
@@ -99115,7 +99123,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 24,
+			"bullet_damage": 24.96,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -99183,10 +99191,10 @@
 			"shots_per_second_with_reload": 1.0403120936280885,
 			"bullets_per_second": 1.5873015873015872,
 			"bullets_per_second_with_reload": 1.0403120936280885,
-			"damage_per_second": 38.095238095238095,
-			"damage_per_second_with_reload": 24.967490247074124,
-			"damage_per_shot": 24,
-			"damage_per_magazine": 192
+			"damage_per_second": 39.61904761904762,
+			"damage_per_second_with_reload": 25.96618985695709,
+			"damage_per_shot": 24.96,
+			"damage_per_magazine": 199.68
 		}
 	},
 	{
@@ -101175,7 +101183,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 6.3,
+			"bullet_damage": 6.55,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -101244,10 +101252,10 @@
 			"shots_per_second_with_reload": 5.263157894736842,
 			"bullets_per_second": 11.76470588235294,
 			"bullets_per_second_with_reload": 5.263157894736842,
-			"damage_per_second": 74.11764705882352,
-			"damage_per_second_with_reload": 33.1578947368421,
-			"damage_per_shot": 6.3,
-			"damage_per_magazine": 189
+			"damage_per_second": 77.05882352941175,
+			"damage_per_second_with_reload": 34.47368421052631,
+			"damage_per_shot": 6.55,
+			"damage_per_magazine": 196.5
 		}
 	},
 	{
@@ -103442,7 +103450,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 20.1,
+			"bullet_damage": 20.9,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 0.054,
@@ -103506,10 +103514,10 @@
 			"shots_per_second_with_reload": 1.5026296018031555,
 			"bullets_per_second": 6.802721088435375,
 			"bullets_per_second_with_reload": 4.507888805409467,
-			"damage_per_second": 136.73469387755105,
-			"damage_per_second_with_reload": 90.60856498873028,
-			"damage_per_shot": 60.300000000000004,
-			"damage_per_magazine": 723.6
+			"damage_per_second": 142.1768707482993,
+			"damage_per_second_with_reload": 94.21487603305785,
+			"damage_per_shot": 62.699999999999996,
+			"damage_per_magazine": 752.4
 		}
 	},
 	{
@@ -181322,7 +181330,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 16,
+			"bullet_damage": 16.64,
 			"bullet_gravity_scale": 0.8,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -181385,10 +181393,10 @@
 			"shots_per_second_with_reload": 2.3090586145648313,
 			"bullets_per_second": 3.846153846153846,
 			"bullets_per_second_with_reload": 2.3090586145648313,
-			"damage_per_second": 61.53846153846153,
-			"damage_per_second_with_reload": 36.9449378330373,
-			"damage_per_shot": 16,
-			"damage_per_magazine": 208
+			"damage_per_second": 64,
+			"damage_per_second_with_reload": 38.42273534635879,
+			"damage_per_shot": 16.64,
+			"damage_per_magazine": 216.32
 		}
 	},
 	{
@@ -183395,7 +183403,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 18.5,
+			"bullet_damage": 19.24,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 1,
@@ -183487,10 +183495,10 @@
 			"shots_per_second_with_reload": 1.775147928994083,
 			"bullets_per_second": 2.6315789473684212,
 			"bullets_per_second_with_reload": 1.775147928994083,
-			"damage_per_second": 48.684210526315795,
-			"damage_per_second_with_reload": 32.84023668639053,
-			"damage_per_shot": 18.5,
-			"damage_per_magazine": 277.5
+			"damage_per_second": 50.63157894736842,
+			"damage_per_second_with_reload": 34.15384615384615,
+			"damage_per_shot": 19.24,
+			"damage_per_magazine": 288.59999999999997
 		}
 	},
 	{
@@ -185998,7 +186006,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 3.6,
+			"bullet_damage": 3.74,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -186094,10 +186102,10 @@
 			"shots_per_second_with_reload": 5.442176870748299,
 			"bullets_per_second": 9.30232558139535,
 			"bullets_per_second_with_reload": 5.442176870748299,
-			"damage_per_second": 33.48837209302326,
-			"damage_per_second_with_reload": 19.591836734693878,
-			"damage_per_shot": 3.6,
-			"damage_per_magazine": 144
+			"damage_per_second": 34.79069767441861,
+			"damage_per_second_with_reload": 20.35374149659864,
+			"damage_per_shot": 3.74,
+			"damage_per_magazine": 149.60000000000002
 		},
 		"use_custom_crosshair_settings": true,
 		"custom_crosshair_settings": {
@@ -190206,7 +190214,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 5.1,
+			"bullet_damage": 5.3,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -190306,10 +190314,10 @@
 			"shots_per_second_with_reload": 1.0769230769230769,
 			"bullets_per_second": 8.23529411764706,
 			"bullets_per_second_with_reload": 7.538461538461538,
-			"damage_per_second": 42,
-			"damage_per_second_with_reload": 38.44615384615384,
-			"damage_per_shot": 35.699999999999996,
-			"damage_per_magazine": 249.89999999999998
+			"damage_per_second": 43.64705882352941,
+			"damage_per_second_with_reload": 39.95384615384615,
+			"damage_per_shot": 37.1,
+			"damage_per_magazine": 259.7
 		},
 		"use_custom_crosshair_settings": true,
 		"custom_crosshair_settings": {
@@ -194761,7 +194769,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 18,
+			"bullet_damage": 18.72,
 			"bullet_gravity_scale": 0.2,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 5,
@@ -194829,10 +194837,10 @@
 			"shots_per_second_with_reload": 1.1611030478955007,
 			"bullets_per_second": 1.7241379310344829,
 			"bullets_per_second_with_reload": 1.1611030478955007,
-			"damage_per_second": 31.03448275862069,
-			"damage_per_second_with_reload": 20.899854862119014,
-			"damage_per_shot": 18,
-			"damage_per_magazine": 144
+			"damage_per_second": 32.275862068965516,
+			"damage_per_second_with_reload": 21.735849056603772,
+			"damage_per_shot": 18.72,
+			"damage_per_magazine": 149.76
 		},
 		"crosshair_css_class": "celeste",
 		"custom_crosshair_settings": {
@@ -196468,7 +196476,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": false,
-			"bullet_damage": 30,
+			"bullet_damage": 31.2,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -196565,10 +196573,10 @@
 			"shots_per_second_with_reload": 1.1811023622047245,
 			"bullets_per_second": 1.5384615384615383,
 			"bullets_per_second_with_reload": 1.1811023622047245,
-			"damage_per_second": 46.153846153846146,
-			"damage_per_second_with_reload": 35.43307086614173,
-			"damage_per_shot": 30,
-			"damage_per_magazine": 450
+			"damage_per_second": 47.99999999999999,
+			"damage_per_second_with_reload": 36.85039370078741,
+			"damage_per_shot": 31.2,
+			"damage_per_magazine": 468
 		},
 		"use_custom_crosshair_settings": false,
 		"custom_crosshair_settings": {
@@ -199205,7 +199213,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 8.8,
+			"bullet_damage": 9.15,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -199273,10 +199281,10 @@
 			"shots_per_second_with_reload": 2.0270270270270268,
 			"bullets_per_second": 9.67741935483871,
 			"bullets_per_second_with_reload": 6.081081081081081,
-			"damage_per_second": 85.16129032258065,
-			"damage_per_second_with_reload": 53.513513513513516,
-			"damage_per_shot": 26.400000000000002,
-			"damage_per_magazine": 396.00000000000006
+			"damage_per_second": 88.5483870967742,
+			"damage_per_second_with_reload": 55.64189189189189,
+			"damage_per_shot": 27.450000000000003,
+			"damage_per_magazine": 411.75000000000006
 		}
 	},
 	{
@@ -200178,13 +200186,13 @@
 				"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/icons/icons/properties/move_speed.svg"
 			},
 			"MeleeSpiritDamage": {
-				"value": "0",
+				"value": "26",
 				"css_class": "tech_damage",
 				"scale_function": {
 					"class_name": "scale_function_tech_damage",
 					"subclass_name": "MeleeSpiritDamage_scale_function",
 					"specific_stat_scale_type": "ETechPower",
-					"stat_scale": 0
+					"stat_scale": 0.32
 				},
 				"label": "Light Melee Spirit Damage",
 				"postvalue_label": "Light Melee Spirit Damage",
@@ -200411,7 +200419,7 @@
 			"CITADEL_ABILITY_BEHAVIOR_CASTABLE_WHILE_BUSY"
 		],
 		"description": {
-			"desc": "Your bench's legs extend, granting <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"#0F9\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M81.5143 72.4711L117.08 34.3552L68.8057 2L57.0343 31.8506L11 87.2257L34.7257 103.141L43.3657 96.9254L58.4286 118.989L83.2514 124.977L108.646 125L114.269 116.666L95.96 103.665L81.5143 72.4711Z\" fill=\"#0F9\"/>\n</svg>\n<span class=\"inline-attribute-label BonusMoveSpeed\" style=\"color: #0F9;\">bonus move speed</span>, higher jumps, <span class=\"highlight\">Debuff Resistance</span> and <span class=\"highlight\">Melee Resistance</span>.<br><br><span class=\"diminish\">Light Melee:</span> Perform a <span class=\"highlight\">kick</span> that knocks enemies back.<br><span class=\"diminish\">Heavy Melee:</span> Perform a <span class=\"highlight\">ground pound</span> that applies <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"#FFEFD7\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.51518 108.266H46.7033V108.147V108.029L38.8617 93.5336L20.2082 88.8999C15.0993 87.593 12.0102 82.4841 13.3172 77.3752C14.3865 73.0979 18.1884 70.1276 22.5845 70.1276C23.2974 70.1276 24.129 70.2464 24.8419 70.3652L47.535 75.9494C50.1488 76.5435 52.4063 78.3256 53.5944 80.7019L60.7231 93.89H78.3073L63.4558 67.8702C60.8419 63.3553 62.5053 57.5336 67.0201 54.9197C68.4459 54.088 70.1092 53.7316 71.6538 53.7316C75.0993 53.7316 78.1884 55.6326 79.9706 58.6029L100.169 94.2464C100.882 95.4346 101.238 96.8603 101.357 98.286C101.357 98.5237 101.357 98.6425 101.357 98.8801V101.494C104.089 98.6425 107.773 96.8603 111.931 96.5039C103.971 44.7019 59.1785 4.8999 5.11914 4.8999V109.336C6.54488 108.623 7.97062 108.266 9.51518 108.266Z\" fill=\"#FFEFD7\" fill-opacity=\"0.5\"/>\n<path d=\"M69.4297 58.9833C71.7133 57.6893 74.6135 58.4915 75.9075 60.775L96.1055 96.4186C96.6022 97.2952 96.7901 98.2626 96.7038 99.1951V122.583H51.5553V122.524H9.51517C6.89045 122.524 4.7627 120.396 4.7627 117.771C4.7627 115.147 6.89045 113.019 9.51517 113.019H51.5553V106.637C51.331 106.38 51.1312 106.093 50.9615 105.781L42.1019 89.449L21.4488 84.3668C18.9002 83.7396 17.3425 81.1651 17.9696 78.6164C18.5968 76.0677 21.1713 74.51 23.72 75.1372L46.4131 80.7213C47.7124 81.0411 48.8168 81.8938 49.4549 83.07L57.9996 98.8211L86.542 98.8211L67.638 65.4611C66.344 63.1775 67.1461 60.2773 69.4297 58.9833Z\" fill=\"#FFEFD7\"/>\n<path d=\"M125.238 113.019C125.238 119.581 119.919 124.9 113.357 124.9C106.795 124.9 101.476 119.581 101.476 113.019C101.476 106.457 106.795 101.138 113.357 101.138C119.919 101.138 125.238 106.457 125.238 113.019Z\" fill=\"#FFEFD7\"/>\n</svg>\n<span class=\"inline-attribute-label KnockUp\" style=\"color: #FFEFD7;\">knockup</span>, <img src=\"https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_slow_large.png\" class=\"inline-attribute Slow\" alt=\"slow\"/><span class=\"inline-attribute-label Slow\">slow</span>, and deals <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M53.7875 20.0238C48.6533 13.3022 40.8042 9 32.0027 9C16.5345 9 4 22.2789 4 38.6558C4 38.7707 4.00052 38.8854 4.00155 39H91.8416L94.7229 33.1618C97.2906 27.9591 104.71 27.9591 107.277 33.1618L110.159 39H115.998C115.999 38.8854 116 38.7707 116 38.6558C116 22.2789 103.466 9 87.9973 9C79.1958 9 71.3467 13.3022 66.2125 20.0238C65.7565 20.6214 65.336 21.1783 64.9462 21.6946C62.4734 24.9699 61.2367 26.6078 59.9993 26.6084C58.7614 26.609 57.5227 24.9711 55.0449 21.6946C54.6545 21.1783 54.2333 20.6214 53.7766 20.0238H53.7875Z\" fill=\"white\"/>\n<path d=\"M79.7015 79L79.5588 79.8323C78.7516 84.5386 82.6742 88.3253 86.9508 88.0132C86.8571 88.1111 86.7634 88.209 86.6696 88.3069C78.1991 97.1552 69.4174 106.328 62.6218 116.742C61.1111 119.051 58.8889 119.051 57.3782 116.742C50.5788 106.325 41.7966 97.1509 33.3264 88.303C30.3317 85.1748 27.3761 82.0873 24.5608 79H79.7015Z\" fill=\"white\"/>\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M101.901 35.5496C101.512 34.8168 100.488 34.8168 100.099 35.5497L93.0406 48.845C92.8929 49.123 92.6315 49.3183 92.3283 49.3766L77.8385 52.1641C77.0398 52.3178 76.7233 53.3185 77.2815 53.9252L87.4091 64.9295C87.6209 65.1597 87.7208 65.4756 87.6812 65.7898L85.7842 80.8078C85.6796 81.6357 86.5083 82.2542 87.2424 81.8963L100.56 75.402C100.838 75.2662 101.162 75.2662 101.44 75.402L114.758 81.8963C115.492 82.2542 116.32 81.6357 116.216 80.8078L114.319 65.7898C114.279 65.4756 114.379 65.1597 114.591 64.9295L124.718 53.9252C125.277 53.3185 124.96 52.3178 124.161 52.1641L109.672 49.3766C109.369 49.3183 109.107 49.123 108.959 48.845L101.901 35.5496ZM100.036 43.0789C100.366 42.1579 101.634 42.1579 101.964 43.0789L105.019 51.6179C105.01 51.6983 105.017 51.7822 105.041 51.8662L107.687 61.1634C107.817 61.6217 108.371 61.7807 108.714 61.4584L111.336 58.9947C111.498 58.8428 111.571 58.6153 111.528 58.3944L110.687 53.9877H117.422C118.389 53.9877 118.82 55.2373 118.067 55.8622L110.702 61.9792C110.601 61.9949 110.502 62.0365 110.413 62.1066L102.948 68.0247C102.581 68.3164 102.638 68.9036 103.055 69.1143L106.244 70.7259C106.44 70.8252 106.673 70.8121 106.858 70.6913L110.254 68.4723L112.085 75.0776C112.35 76.0329 111.299 76.8003 110.508 76.2296L101.591 69.8003C101.471 69.7136 101.337 69.6563 101.199 69.6285L95.0376 65.3393C94.6474 65.0677 94.116 65.3179 94.0614 65.7987L93.6534 69.3978C93.6281 69.6213 93.718 69.8423 93.8907 69.9808L96.868 72.3692L91.5448 76.2279C90.7554 76.8001 89.7037 76.0372 89.9645 75.0816L92.6557 65.2197C92.6717 65.1902 92.6845 65.1581 92.6935 65.1237L95.058 56.0862C95.1347 55.7934 94.8946 55.5156 94.6024 55.5592L90.6768 56.1448C90.5236 56.1678 90.3959 56.2773 90.3466 56.428L89.0988 60.2424L83.9931 56.1163C83.2355 55.5041 83.6428 54.2537 84.6065 54.2331L94.8405 54.0152C94.8711 54.0191 94.9023 54.0206 94.934 54.0198L103.141 53.8011C103.588 53.7892 103.88 53.3157 103.7 52.8958L102.212 49.4285C102.111 49.1944 101.886 49.0435 101.637 49.0435H97.9024L100.036 43.0789Z\" fill=\"white\"/>\n<path d=\"M67 57C68.1046 57 69 57.8954 69 59C69 60.1046 68.1046 61 67 61H7C5.89543 61 5 60.1046 5 59C5 57.8954 5.89543 57 7 57H67Z\" fill=\"white\"/>\n</svg>\n<span class=\"inline-attribute-label SpiritDamage\">spirit damage</span>.<br><br><span class=\"diminish\">Hold Crouch / slide to charge a high jump, release to jump.</span>",
+			"desc": "Your bench's legs extend, granting <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"#0F9\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M81.5143 72.4711L117.08 34.3552L68.8057 2L57.0343 31.8506L11 87.2257L34.7257 103.141L43.3657 96.9254L58.4286 118.989L83.2514 124.977L108.646 125L114.269 116.666L95.96 103.665L81.5143 72.4711Z\" fill=\"#0F9\"/>\n</svg>\n<span class=\"inline-attribute-label BonusMoveSpeed\" style=\"color: #0F9;\">bonus move speed</span>, higher jumps, <span class=\"highlight\">Debuff Resistance</span> and <span class=\"highlight\">Melee Resistance</span>.<br><br><span class=\"diminish\">Light Melee:</span> Perform a <span class=\"highlight\">kick</span> that knocks enemies back and deals <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M53.7875 20.0238C48.6533 13.3022 40.8042 9 32.0027 9C16.5345 9 4 22.2789 4 38.6558C4 38.7707 4.00052 38.8854 4.00155 39H91.8416L94.7229 33.1618C97.2906 27.9591 104.71 27.9591 107.277 33.1618L110.159 39H115.998C115.999 38.8854 116 38.7707 116 38.6558C116 22.2789 103.466 9 87.9973 9C79.1958 9 71.3467 13.3022 66.2125 20.0238C65.7565 20.6214 65.336 21.1783 64.9462 21.6946C62.4734 24.9699 61.2367 26.6078 59.9993 26.6084C58.7614 26.609 57.5227 24.9711 55.0449 21.6946C54.6545 21.1783 54.2333 20.6214 53.7766 20.0238H53.7875Z\" fill=\"white\"/>\n<path d=\"M79.7015 79L79.5588 79.8323C78.7516 84.5386 82.6742 88.3253 86.9508 88.0132C86.8571 88.1111 86.7634 88.209 86.6696 88.3069C78.1991 97.1552 69.4174 106.328 62.6218 116.742C61.1111 119.051 58.8889 119.051 57.3782 116.742C50.5788 106.325 41.7966 97.1509 33.3264 88.303C30.3317 85.1748 27.3761 82.0873 24.5608 79H79.7015Z\" fill=\"white\"/>\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M101.901 35.5496C101.512 34.8168 100.488 34.8168 100.099 35.5497L93.0406 48.845C92.8929 49.123 92.6315 49.3183 92.3283 49.3766L77.8385 52.1641C77.0398 52.3178 76.7233 53.3185 77.2815 53.9252L87.4091 64.9295C87.6209 65.1597 87.7208 65.4756 87.6812 65.7898L85.7842 80.8078C85.6796 81.6357 86.5083 82.2542 87.2424 81.8963L100.56 75.402C100.838 75.2662 101.162 75.2662 101.44 75.402L114.758 81.8963C115.492 82.2542 116.32 81.6357 116.216 80.8078L114.319 65.7898C114.279 65.4756 114.379 65.1597 114.591 64.9295L124.718 53.9252C125.277 53.3185 124.96 52.3178 124.161 52.1641L109.672 49.3766C109.369 49.3183 109.107 49.123 108.959 48.845L101.901 35.5496ZM100.036 43.0789C100.366 42.1579 101.634 42.1579 101.964 43.0789L105.019 51.6179C105.01 51.6983 105.017 51.7822 105.041 51.8662L107.687 61.1634C107.817 61.6217 108.371 61.7807 108.714 61.4584L111.336 58.9947C111.498 58.8428 111.571 58.6153 111.528 58.3944L110.687 53.9877H117.422C118.389 53.9877 118.82 55.2373 118.067 55.8622L110.702 61.9792C110.601 61.9949 110.502 62.0365 110.413 62.1066L102.948 68.0247C102.581 68.3164 102.638 68.9036 103.055 69.1143L106.244 70.7259C106.44 70.8252 106.673 70.8121 106.858 70.6913L110.254 68.4723L112.085 75.0776C112.35 76.0329 111.299 76.8003 110.508 76.2296L101.591 69.8003C101.471 69.7136 101.337 69.6563 101.199 69.6285L95.0376 65.3393C94.6474 65.0677 94.116 65.3179 94.0614 65.7987L93.6534 69.3978C93.6281 69.6213 93.718 69.8423 93.8907 69.9808L96.868 72.3692L91.5448 76.2279C90.7554 76.8001 89.7037 76.0372 89.9645 75.0816L92.6557 65.2197C92.6717 65.1902 92.6845 65.1581 92.6935 65.1237L95.058 56.0862C95.1347 55.7934 94.8946 55.5156 94.6024 55.5592L90.6768 56.1448C90.5236 56.1678 90.3959 56.2773 90.3466 56.428L89.0988 60.2424L83.9931 56.1163C83.2355 55.5041 83.6428 54.2537 84.6065 54.2331L94.8405 54.0152C94.8711 54.0191 94.9023 54.0206 94.934 54.0198L103.141 53.8011C103.588 53.7892 103.88 53.3157 103.7 52.8958L102.212 49.4285C102.111 49.1944 101.886 49.0435 101.637 49.0435H97.9024L100.036 43.0789Z\" fill=\"white\"/>\n<path d=\"M67 57C68.1046 57 69 57.8954 69 59C69 60.1046 68.1046 61 67 61H7C5.89543 61 5 60.1046 5 59C5 57.8954 5.89543 57 7 57H67Z\" fill=\"white\"/>\n</svg>\n<span class=\"inline-attribute-label SpiritDamage\">spirit damage</span>.<br><span class=\"diminish\">Heavy Melee:</span> Perform a <span class=\"highlight\">ground pound</span> that applies <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"#FFEFD7\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.51518 108.266H46.7033V108.147V108.029L38.8617 93.5336L20.2082 88.8999C15.0993 87.593 12.0102 82.4841 13.3172 77.3752C14.3865 73.0979 18.1884 70.1276 22.5845 70.1276C23.2974 70.1276 24.129 70.2464 24.8419 70.3652L47.535 75.9494C50.1488 76.5435 52.4063 78.3256 53.5944 80.7019L60.7231 93.89H78.3073L63.4558 67.8702C60.8419 63.3553 62.5053 57.5336 67.0201 54.9197C68.4459 54.088 70.1092 53.7316 71.6538 53.7316C75.0993 53.7316 78.1884 55.6326 79.9706 58.6029L100.169 94.2464C100.882 95.4346 101.238 96.8603 101.357 98.286C101.357 98.5237 101.357 98.6425 101.357 98.8801V101.494C104.089 98.6425 107.773 96.8603 111.931 96.5039C103.971 44.7019 59.1785 4.8999 5.11914 4.8999V109.336C6.54488 108.623 7.97062 108.266 9.51518 108.266Z\" fill=\"#FFEFD7\" fill-opacity=\"0.5\"/>\n<path d=\"M69.4297 58.9833C71.7133 57.6893 74.6135 58.4915 75.9075 60.775L96.1055 96.4186C96.6022 97.2952 96.7901 98.2626 96.7038 99.1951V122.583H51.5553V122.524H9.51517C6.89045 122.524 4.7627 120.396 4.7627 117.771C4.7627 115.147 6.89045 113.019 9.51517 113.019H51.5553V106.637C51.331 106.38 51.1312 106.093 50.9615 105.781L42.1019 89.449L21.4488 84.3668C18.9002 83.7396 17.3425 81.1651 17.9696 78.6164C18.5968 76.0677 21.1713 74.51 23.72 75.1372L46.4131 80.7213C47.7124 81.0411 48.8168 81.8938 49.4549 83.07L57.9996 98.8211L86.542 98.8211L67.638 65.4611C66.344 63.1775 67.1461 60.2773 69.4297 58.9833Z\" fill=\"#FFEFD7\"/>\n<path d=\"M125.238 113.019C125.238 119.581 119.919 124.9 113.357 124.9C106.795 124.9 101.476 119.581 101.476 113.019C101.476 106.457 106.795 101.138 113.357 101.138C119.919 101.138 125.238 106.457 125.238 113.019Z\" fill=\"#FFEFD7\"/>\n</svg>\n<span class=\"inline-attribute-label KnockUp\" style=\"color: #FFEFD7;\">knockup</span>, <img src=\"https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_slow_large.png\" class=\"inline-attribute Slow\" alt=\"slow\"/><span class=\"inline-attribute-label Slow\">slow</span>, and deals <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M53.7875 20.0238C48.6533 13.3022 40.8042 9 32.0027 9C16.5345 9 4 22.2789 4 38.6558C4 38.7707 4.00052 38.8854 4.00155 39H91.8416L94.7229 33.1618C97.2906 27.9591 104.71 27.9591 107.277 33.1618L110.159 39H115.998C115.999 38.8854 116 38.7707 116 38.6558C116 22.2789 103.466 9 87.9973 9C79.1958 9 71.3467 13.3022 66.2125 20.0238C65.7565 20.6214 65.336 21.1783 64.9462 21.6946C62.4734 24.9699 61.2367 26.6078 59.9993 26.6084C58.7614 26.609 57.5227 24.9711 55.0449 21.6946C54.6545 21.1783 54.2333 20.6214 53.7766 20.0238H53.7875Z\" fill=\"white\"/>\n<path d=\"M79.7015 79L79.5588 79.8323C78.7516 84.5386 82.6742 88.3253 86.9508 88.0132C86.8571 88.1111 86.7634 88.209 86.6696 88.3069C78.1991 97.1552 69.4174 106.328 62.6218 116.742C61.1111 119.051 58.8889 119.051 57.3782 116.742C50.5788 106.325 41.7966 97.1509 33.3264 88.303C30.3317 85.1748 27.3761 82.0873 24.5608 79H79.7015Z\" fill=\"white\"/>\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M101.901 35.5496C101.512 34.8168 100.488 34.8168 100.099 35.5497L93.0406 48.845C92.8929 49.123 92.6315 49.3183 92.3283 49.3766L77.8385 52.1641C77.0398 52.3178 76.7233 53.3185 77.2815 53.9252L87.4091 64.9295C87.6209 65.1597 87.7208 65.4756 87.6812 65.7898L85.7842 80.8078C85.6796 81.6357 86.5083 82.2542 87.2424 81.8963L100.56 75.402C100.838 75.2662 101.162 75.2662 101.44 75.402L114.758 81.8963C115.492 82.2542 116.32 81.6357 116.216 80.8078L114.319 65.7898C114.279 65.4756 114.379 65.1597 114.591 64.9295L124.718 53.9252C125.277 53.3185 124.96 52.3178 124.161 52.1641L109.672 49.3766C109.369 49.3183 109.107 49.123 108.959 48.845L101.901 35.5496ZM100.036 43.0789C100.366 42.1579 101.634 42.1579 101.964 43.0789L105.019 51.6179C105.01 51.6983 105.017 51.7822 105.041 51.8662L107.687 61.1634C107.817 61.6217 108.371 61.7807 108.714 61.4584L111.336 58.9947C111.498 58.8428 111.571 58.6153 111.528 58.3944L110.687 53.9877H117.422C118.389 53.9877 118.82 55.2373 118.067 55.8622L110.702 61.9792C110.601 61.9949 110.502 62.0365 110.413 62.1066L102.948 68.0247C102.581 68.3164 102.638 68.9036 103.055 69.1143L106.244 70.7259C106.44 70.8252 106.673 70.8121 106.858 70.6913L110.254 68.4723L112.085 75.0776C112.35 76.0329 111.299 76.8003 110.508 76.2296L101.591 69.8003C101.471 69.7136 101.337 69.6563 101.199 69.6285L95.0376 65.3393C94.6474 65.0677 94.116 65.3179 94.0614 65.7987L93.6534 69.3978C93.6281 69.6213 93.718 69.8423 93.8907 69.9808L96.868 72.3692L91.5448 76.2279C90.7554 76.8001 89.7037 76.0372 89.9645 75.0816L92.6557 65.2197C92.6717 65.1902 92.6845 65.1581 92.6935 65.1237L95.058 56.0862C95.1347 55.7934 94.8946 55.5156 94.6024 55.5592L90.6768 56.1448C90.5236 56.1678 90.3959 56.2773 90.3466 56.428L89.0988 60.2424L83.9931 56.1163C83.2355 55.5041 83.6428 54.2537 84.6065 54.2331L94.8405 54.0152C94.8711 54.0191 94.9023 54.0206 94.934 54.0198L103.141 53.8011C103.588 53.7892 103.88 53.3157 103.7 52.8958L102.212 49.4285C102.111 49.1944 101.886 49.0435 101.637 49.0435H97.9024L100.036 43.0789Z\" fill=\"white\"/>\n<path d=\"M67 57C68.1046 57 69 57.8954 69 59C69 60.1046 68.1046 61 67 61H7C5.89543 61 5 60.1046 5 59C5 57.8954 5.89543 57 7 57H67Z\" fill=\"white\"/>\n</svg>\n<span class=\"inline-attribute-label SpiritDamage\">spirit damage</span>.<br><br><span class=\"diminish\">Hold Crouch / slide to charge a high jump, release to jump.</span>",
 			"quip": "Granny Long Legs: jump high and kick anyone nearby with spirit-charged legs.",
 			"t1_desc": "+2.5m Move Speed",
 			"t2_desc": "-7.0s Cooldown",
@@ -200420,7 +200428,7 @@
 		"tooltip_details": {
 			"info_sections": [
 				{
-					"loc_string": "Your bench's legs extend, granting <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"#0F9\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M81.5143 72.4711L117.08 34.3552L68.8057 2L57.0343 31.8506L11 87.2257L34.7257 103.141L43.3657 96.9254L58.4286 118.989L83.2514 124.977L108.646 125L114.269 116.666L95.96 103.665L81.5143 72.4711Z\" fill=\"#0F9\"/>\n</svg>\n<span class=\"inline-attribute-label BonusMoveSpeed\" style=\"color: #0F9;\">bonus move speed</span>, higher jumps, <span class=\"highlight\">Debuff Resistance</span> and <span class=\"highlight\">Melee Resistance</span>.<br><br><span class=\"diminish\">Light Melee:</span> Perform a <span class=\"highlight\">kick</span> that knocks enemies back.<br><span class=\"diminish\">Heavy Melee:</span> Perform a <span class=\"highlight\">ground pound</span> that applies <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"#FFEFD7\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.51518 108.266H46.7033V108.147V108.029L38.8617 93.5336L20.2082 88.8999C15.0993 87.593 12.0102 82.4841 13.3172 77.3752C14.3865 73.0979 18.1884 70.1276 22.5845 70.1276C23.2974 70.1276 24.129 70.2464 24.8419 70.3652L47.535 75.9494C50.1488 76.5435 52.4063 78.3256 53.5944 80.7019L60.7231 93.89H78.3073L63.4558 67.8702C60.8419 63.3553 62.5053 57.5336 67.0201 54.9197C68.4459 54.088 70.1092 53.7316 71.6538 53.7316C75.0993 53.7316 78.1884 55.6326 79.9706 58.6029L100.169 94.2464C100.882 95.4346 101.238 96.8603 101.357 98.286C101.357 98.5237 101.357 98.6425 101.357 98.8801V101.494C104.089 98.6425 107.773 96.8603 111.931 96.5039C103.971 44.7019 59.1785 4.8999 5.11914 4.8999V109.336C6.54488 108.623 7.97062 108.266 9.51518 108.266Z\" fill=\"#FFEFD7\" fill-opacity=\"0.5\"/>\n<path d=\"M69.4297 58.9833C71.7133 57.6893 74.6135 58.4915 75.9075 60.775L96.1055 96.4186C96.6022 97.2952 96.7901 98.2626 96.7038 99.1951V122.583H51.5553V122.524H9.51517C6.89045 122.524 4.7627 120.396 4.7627 117.771C4.7627 115.147 6.89045 113.019 9.51517 113.019H51.5553V106.637C51.331 106.38 51.1312 106.093 50.9615 105.781L42.1019 89.449L21.4488 84.3668C18.9002 83.7396 17.3425 81.1651 17.9696 78.6164C18.5968 76.0677 21.1713 74.51 23.72 75.1372L46.4131 80.7213C47.7124 81.0411 48.8168 81.8938 49.4549 83.07L57.9996 98.8211L86.542 98.8211L67.638 65.4611C66.344 63.1775 67.1461 60.2773 69.4297 58.9833Z\" fill=\"#FFEFD7\"/>\n<path d=\"M125.238 113.019C125.238 119.581 119.919 124.9 113.357 124.9C106.795 124.9 101.476 119.581 101.476 113.019C101.476 106.457 106.795 101.138 113.357 101.138C119.919 101.138 125.238 106.457 125.238 113.019Z\" fill=\"#FFEFD7\"/>\n</svg>\n<span class=\"inline-attribute-label KnockUp\" style=\"color: #FFEFD7;\">knockup</span>, <img src=\"https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_slow_large.png\" class=\"inline-attribute Slow\" alt=\"slow\"/><span class=\"inline-attribute-label Slow\">slow</span>, and deals <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M53.7875 20.0238C48.6533 13.3022 40.8042 9 32.0027 9C16.5345 9 4 22.2789 4 38.6558C4 38.7707 4.00052 38.8854 4.00155 39H91.8416L94.7229 33.1618C97.2906 27.9591 104.71 27.9591 107.277 33.1618L110.159 39H115.998C115.999 38.8854 116 38.7707 116 38.6558C116 22.2789 103.466 9 87.9973 9C79.1958 9 71.3467 13.3022 66.2125 20.0238C65.7565 20.6214 65.336 21.1783 64.9462 21.6946C62.4734 24.9699 61.2367 26.6078 59.9993 26.6084C58.7614 26.609 57.5227 24.9711 55.0449 21.6946C54.6545 21.1783 54.2333 20.6214 53.7766 20.0238H53.7875Z\" fill=\"white\"/>\n<path d=\"M79.7015 79L79.5588 79.8323C78.7516 84.5386 82.6742 88.3253 86.9508 88.0132C86.8571 88.1111 86.7634 88.209 86.6696 88.3069C78.1991 97.1552 69.4174 106.328 62.6218 116.742C61.1111 119.051 58.8889 119.051 57.3782 116.742C50.5788 106.325 41.7966 97.1509 33.3264 88.303C30.3317 85.1748 27.3761 82.0873 24.5608 79H79.7015Z\" fill=\"white\"/>\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M101.901 35.5496C101.512 34.8168 100.488 34.8168 100.099 35.5497L93.0406 48.845C92.8929 49.123 92.6315 49.3183 92.3283 49.3766L77.8385 52.1641C77.0398 52.3178 76.7233 53.3185 77.2815 53.9252L87.4091 64.9295C87.6209 65.1597 87.7208 65.4756 87.6812 65.7898L85.7842 80.8078C85.6796 81.6357 86.5083 82.2542 87.2424 81.8963L100.56 75.402C100.838 75.2662 101.162 75.2662 101.44 75.402L114.758 81.8963C115.492 82.2542 116.32 81.6357 116.216 80.8078L114.319 65.7898C114.279 65.4756 114.379 65.1597 114.591 64.9295L124.718 53.9252C125.277 53.3185 124.96 52.3178 124.161 52.1641L109.672 49.3766C109.369 49.3183 109.107 49.123 108.959 48.845L101.901 35.5496ZM100.036 43.0789C100.366 42.1579 101.634 42.1579 101.964 43.0789L105.019 51.6179C105.01 51.6983 105.017 51.7822 105.041 51.8662L107.687 61.1634C107.817 61.6217 108.371 61.7807 108.714 61.4584L111.336 58.9947C111.498 58.8428 111.571 58.6153 111.528 58.3944L110.687 53.9877H117.422C118.389 53.9877 118.82 55.2373 118.067 55.8622L110.702 61.9792C110.601 61.9949 110.502 62.0365 110.413 62.1066L102.948 68.0247C102.581 68.3164 102.638 68.9036 103.055 69.1143L106.244 70.7259C106.44 70.8252 106.673 70.8121 106.858 70.6913L110.254 68.4723L112.085 75.0776C112.35 76.0329 111.299 76.8003 110.508 76.2296L101.591 69.8003C101.471 69.7136 101.337 69.6563 101.199 69.6285L95.0376 65.3393C94.6474 65.0677 94.116 65.3179 94.0614 65.7987L93.6534 69.3978C93.6281 69.6213 93.718 69.8423 93.8907 69.9808L96.868 72.3692L91.5448 76.2279C90.7554 76.8001 89.7037 76.0372 89.9645 75.0816L92.6557 65.2197C92.6717 65.1902 92.6845 65.1581 92.6935 65.1237L95.058 56.0862C95.1347 55.7934 94.8946 55.5156 94.6024 55.5592L90.6768 56.1448C90.5236 56.1678 90.3959 56.2773 90.3466 56.428L89.0988 60.2424L83.9931 56.1163C83.2355 55.5041 83.6428 54.2537 84.6065 54.2331L94.8405 54.0152C94.8711 54.0191 94.9023 54.0206 94.934 54.0198L103.141 53.8011C103.588 53.7892 103.88 53.3157 103.7 52.8958L102.212 49.4285C102.111 49.1944 101.886 49.0435 101.637 49.0435H97.9024L100.036 43.0789Z\" fill=\"white\"/>\n<path d=\"M67 57C68.1046 57 69 57.8954 69 59C69 60.1046 68.1046 61 67 61H7C5.89543 61 5 60.1046 5 59C5 57.8954 5.89543 57 7 57H67Z\" fill=\"white\"/>\n</svg>\n<span class=\"inline-attribute-label SpiritDamage\">spirit damage</span>.<br><br><span class=\"diminish\">Hold Crouch / slide to charge a high jump, release to jump.</span>",
+					"loc_string": "Your bench's legs extend, granting <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"#0F9\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M81.5143 72.4711L117.08 34.3552L68.8057 2L57.0343 31.8506L11 87.2257L34.7257 103.141L43.3657 96.9254L58.4286 118.989L83.2514 124.977L108.646 125L114.269 116.666L95.96 103.665L81.5143 72.4711Z\" fill=\"#0F9\"/>\n</svg>\n<span class=\"inline-attribute-label BonusMoveSpeed\" style=\"color: #0F9;\">bonus move speed</span>, higher jumps, <span class=\"highlight\">Debuff Resistance</span> and <span class=\"highlight\">Melee Resistance</span>.<br><br><span class=\"diminish\">Light Melee:</span> Perform a <span class=\"highlight\">kick</span> that knocks enemies back and deals <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M53.7875 20.0238C48.6533 13.3022 40.8042 9 32.0027 9C16.5345 9 4 22.2789 4 38.6558C4 38.7707 4.00052 38.8854 4.00155 39H91.8416L94.7229 33.1618C97.2906 27.9591 104.71 27.9591 107.277 33.1618L110.159 39H115.998C115.999 38.8854 116 38.7707 116 38.6558C116 22.2789 103.466 9 87.9973 9C79.1958 9 71.3467 13.3022 66.2125 20.0238C65.7565 20.6214 65.336 21.1783 64.9462 21.6946C62.4734 24.9699 61.2367 26.6078 59.9993 26.6084C58.7614 26.609 57.5227 24.9711 55.0449 21.6946C54.6545 21.1783 54.2333 20.6214 53.7766 20.0238H53.7875Z\" fill=\"white\"/>\n<path d=\"M79.7015 79L79.5588 79.8323C78.7516 84.5386 82.6742 88.3253 86.9508 88.0132C86.8571 88.1111 86.7634 88.209 86.6696 88.3069C78.1991 97.1552 69.4174 106.328 62.6218 116.742C61.1111 119.051 58.8889 119.051 57.3782 116.742C50.5788 106.325 41.7966 97.1509 33.3264 88.303C30.3317 85.1748 27.3761 82.0873 24.5608 79H79.7015Z\" fill=\"white\"/>\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M101.901 35.5496C101.512 34.8168 100.488 34.8168 100.099 35.5497L93.0406 48.845C92.8929 49.123 92.6315 49.3183 92.3283 49.3766L77.8385 52.1641C77.0398 52.3178 76.7233 53.3185 77.2815 53.9252L87.4091 64.9295C87.6209 65.1597 87.7208 65.4756 87.6812 65.7898L85.7842 80.8078C85.6796 81.6357 86.5083 82.2542 87.2424 81.8963L100.56 75.402C100.838 75.2662 101.162 75.2662 101.44 75.402L114.758 81.8963C115.492 82.2542 116.32 81.6357 116.216 80.8078L114.319 65.7898C114.279 65.4756 114.379 65.1597 114.591 64.9295L124.718 53.9252C125.277 53.3185 124.96 52.3178 124.161 52.1641L109.672 49.3766C109.369 49.3183 109.107 49.123 108.959 48.845L101.901 35.5496ZM100.036 43.0789C100.366 42.1579 101.634 42.1579 101.964 43.0789L105.019 51.6179C105.01 51.6983 105.017 51.7822 105.041 51.8662L107.687 61.1634C107.817 61.6217 108.371 61.7807 108.714 61.4584L111.336 58.9947C111.498 58.8428 111.571 58.6153 111.528 58.3944L110.687 53.9877H117.422C118.389 53.9877 118.82 55.2373 118.067 55.8622L110.702 61.9792C110.601 61.9949 110.502 62.0365 110.413 62.1066L102.948 68.0247C102.581 68.3164 102.638 68.9036 103.055 69.1143L106.244 70.7259C106.44 70.8252 106.673 70.8121 106.858 70.6913L110.254 68.4723L112.085 75.0776C112.35 76.0329 111.299 76.8003 110.508 76.2296L101.591 69.8003C101.471 69.7136 101.337 69.6563 101.199 69.6285L95.0376 65.3393C94.6474 65.0677 94.116 65.3179 94.0614 65.7987L93.6534 69.3978C93.6281 69.6213 93.718 69.8423 93.8907 69.9808L96.868 72.3692L91.5448 76.2279C90.7554 76.8001 89.7037 76.0372 89.9645 75.0816L92.6557 65.2197C92.6717 65.1902 92.6845 65.1581 92.6935 65.1237L95.058 56.0862C95.1347 55.7934 94.8946 55.5156 94.6024 55.5592L90.6768 56.1448C90.5236 56.1678 90.3959 56.2773 90.3466 56.428L89.0988 60.2424L83.9931 56.1163C83.2355 55.5041 83.6428 54.2537 84.6065 54.2331L94.8405 54.0152C94.8711 54.0191 94.9023 54.0206 94.934 54.0198L103.141 53.8011C103.588 53.7892 103.88 53.3157 103.7 52.8958L102.212 49.4285C102.111 49.1944 101.886 49.0435 101.637 49.0435H97.9024L100.036 43.0789Z\" fill=\"white\"/>\n<path d=\"M67 57C68.1046 57 69 57.8954 69 59C69 60.1046 68.1046 61 67 61H7C5.89543 61 5 60.1046 5 59C5 57.8954 5.89543 57 7 57H67Z\" fill=\"white\"/>\n</svg>\n<span class=\"inline-attribute-label SpiritDamage\">spirit damage</span>.<br><span class=\"diminish\">Heavy Melee:</span> Perform a <span class=\"highlight\">ground pound</span> that applies <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"#FFEFD7\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M9.51518 108.266H46.7033V108.147V108.029L38.8617 93.5336L20.2082 88.8999C15.0993 87.593 12.0102 82.4841 13.3172 77.3752C14.3865 73.0979 18.1884 70.1276 22.5845 70.1276C23.2974 70.1276 24.129 70.2464 24.8419 70.3652L47.535 75.9494C50.1488 76.5435 52.4063 78.3256 53.5944 80.7019L60.7231 93.89H78.3073L63.4558 67.8702C60.8419 63.3553 62.5053 57.5336 67.0201 54.9197C68.4459 54.088 70.1092 53.7316 71.6538 53.7316C75.0993 53.7316 78.1884 55.6326 79.9706 58.6029L100.169 94.2464C100.882 95.4346 101.238 96.8603 101.357 98.286C101.357 98.5237 101.357 98.6425 101.357 98.8801V101.494C104.089 98.6425 107.773 96.8603 111.931 96.5039C103.971 44.7019 59.1785 4.8999 5.11914 4.8999V109.336C6.54488 108.623 7.97062 108.266 9.51518 108.266Z\" fill=\"#FFEFD7\" fill-opacity=\"0.5\"/>\n<path d=\"M69.4297 58.9833C71.7133 57.6893 74.6135 58.4915 75.9075 60.775L96.1055 96.4186C96.6022 97.2952 96.7901 98.2626 96.7038 99.1951V122.583H51.5553V122.524H9.51517C6.89045 122.524 4.7627 120.396 4.7627 117.771C4.7627 115.147 6.89045 113.019 9.51517 113.019H51.5553V106.637C51.331 106.38 51.1312 106.093 50.9615 105.781L42.1019 89.449L21.4488 84.3668C18.9002 83.7396 17.3425 81.1651 17.9696 78.6164C18.5968 76.0677 21.1713 74.51 23.72 75.1372L46.4131 80.7213C47.7124 81.0411 48.8168 81.8938 49.4549 83.07L57.9996 98.8211L86.542 98.8211L67.638 65.4611C66.344 63.1775 67.1461 60.2773 69.4297 58.9833Z\" fill=\"#FFEFD7\"/>\n<path d=\"M125.238 113.019C125.238 119.581 119.919 124.9 113.357 124.9C106.795 124.9 101.476 119.581 101.476 113.019C101.476 106.457 106.795 101.138 113.357 101.138C119.919 101.138 125.238 106.457 125.238 113.019Z\" fill=\"#FFEFD7\"/>\n</svg>\n<span class=\"inline-attribute-label KnockUp\" style=\"color: #FFEFD7;\">knockup</span>, <img src=\"https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_slow_large.png\" class=\"inline-attribute Slow\" alt=\"slow\"/><span class=\"inline-attribute-label Slow\">slow</span>, and deals <svg width=\"128\" height=\"128\" viewBox=\"0 0 128 128\" fill=\"white\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M53.7875 20.0238C48.6533 13.3022 40.8042 9 32.0027 9C16.5345 9 4 22.2789 4 38.6558C4 38.7707 4.00052 38.8854 4.00155 39H91.8416L94.7229 33.1618C97.2906 27.9591 104.71 27.9591 107.277 33.1618L110.159 39H115.998C115.999 38.8854 116 38.7707 116 38.6558C116 22.2789 103.466 9 87.9973 9C79.1958 9 71.3467 13.3022 66.2125 20.0238C65.7565 20.6214 65.336 21.1783 64.9462 21.6946C62.4734 24.9699 61.2367 26.6078 59.9993 26.6084C58.7614 26.609 57.5227 24.9711 55.0449 21.6946C54.6545 21.1783 54.2333 20.6214 53.7766 20.0238H53.7875Z\" fill=\"white\"/>\n<path d=\"M79.7015 79L79.5588 79.8323C78.7516 84.5386 82.6742 88.3253 86.9508 88.0132C86.8571 88.1111 86.7634 88.209 86.6696 88.3069C78.1991 97.1552 69.4174 106.328 62.6218 116.742C61.1111 119.051 58.8889 119.051 57.3782 116.742C50.5788 106.325 41.7966 97.1509 33.3264 88.303C30.3317 85.1748 27.3761 82.0873 24.5608 79H79.7015Z\" fill=\"white\"/>\n<path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M101.901 35.5496C101.512 34.8168 100.488 34.8168 100.099 35.5497L93.0406 48.845C92.8929 49.123 92.6315 49.3183 92.3283 49.3766L77.8385 52.1641C77.0398 52.3178 76.7233 53.3185 77.2815 53.9252L87.4091 64.9295C87.6209 65.1597 87.7208 65.4756 87.6812 65.7898L85.7842 80.8078C85.6796 81.6357 86.5083 82.2542 87.2424 81.8963L100.56 75.402C100.838 75.2662 101.162 75.2662 101.44 75.402L114.758 81.8963C115.492 82.2542 116.32 81.6357 116.216 80.8078L114.319 65.7898C114.279 65.4756 114.379 65.1597 114.591 64.9295L124.718 53.9252C125.277 53.3185 124.96 52.3178 124.161 52.1641L109.672 49.3766C109.369 49.3183 109.107 49.123 108.959 48.845L101.901 35.5496ZM100.036 43.0789C100.366 42.1579 101.634 42.1579 101.964 43.0789L105.019 51.6179C105.01 51.6983 105.017 51.7822 105.041 51.8662L107.687 61.1634C107.817 61.6217 108.371 61.7807 108.714 61.4584L111.336 58.9947C111.498 58.8428 111.571 58.6153 111.528 58.3944L110.687 53.9877H117.422C118.389 53.9877 118.82 55.2373 118.067 55.8622L110.702 61.9792C110.601 61.9949 110.502 62.0365 110.413 62.1066L102.948 68.0247C102.581 68.3164 102.638 68.9036 103.055 69.1143L106.244 70.7259C106.44 70.8252 106.673 70.8121 106.858 70.6913L110.254 68.4723L112.085 75.0776C112.35 76.0329 111.299 76.8003 110.508 76.2296L101.591 69.8003C101.471 69.7136 101.337 69.6563 101.199 69.6285L95.0376 65.3393C94.6474 65.0677 94.116 65.3179 94.0614 65.7987L93.6534 69.3978C93.6281 69.6213 93.718 69.8423 93.8907 69.9808L96.868 72.3692L91.5448 76.2279C90.7554 76.8001 89.7037 76.0372 89.9645 75.0816L92.6557 65.2197C92.6717 65.1902 92.6845 65.1581 92.6935 65.1237L95.058 56.0862C95.1347 55.7934 94.8946 55.5156 94.6024 55.5592L90.6768 56.1448C90.5236 56.1678 90.3959 56.2773 90.3466 56.428L89.0988 60.2424L83.9931 56.1163C83.2355 55.5041 83.6428 54.2537 84.6065 54.2331L94.8405 54.0152C94.8711 54.0191 94.9023 54.0206 94.934 54.0198L103.141 53.8011C103.588 53.7892 103.88 53.3157 103.7 52.8958L102.212 49.4285C102.111 49.1944 101.886 49.0435 101.637 49.0435H97.9024L100.036 43.0789Z\" fill=\"white\"/>\n<path d=\"M67 57C68.1046 57 69 57.8954 69 59C69 60.1046 68.1046 61 67 61H7C5.89543 61 5 60.1046 5 59C5 57.8954 5.89543 57 7 57H67Z\" fill=\"white\"/>\n</svg>\n<span class=\"inline-attribute-label SpiritDamage\">spirit damage</span>.<br><br><span class=\"diminish\">Hold Crouch / slide to charge a high jump, release to jump.</span>",
 					"properties_block": [
 						{
 							"properties": [
@@ -201595,7 +201603,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": false,
-			"bullet_damage": 25,
+			"bullet_damage": 26,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -201663,10 +201671,10 @@
 			"shots_per_second_with_reload": 1.103448275862069,
 			"bullets_per_second": 2,
 			"bullets_per_second_with_reload": 1.103448275862069,
-			"damage_per_second": 50,
-			"damage_per_second_with_reload": 27.586206896551722,
-			"damage_per_shot": 25,
-			"damage_per_magazine": 200
+			"damage_per_second": 52,
+			"damage_per_second_with_reload": 28.689655172413794,
+			"damage_per_shot": 26,
+			"damage_per_magazine": 208
 		}
 	},
 	{
@@ -205378,7 +205386,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 15,
+			"bullet_damage": 15.6,
 			"bullet_gravity_scale": 0.05,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -205474,10 +205482,10 @@
 			"shots_per_second_with_reload": 2.014388489208633,
 			"bullets_per_second": 4,
 			"bullets_per_second_with_reload": 2.014388489208633,
-			"damage_per_second": 60,
-			"damage_per_second_with_reload": 30.215827338129493,
-			"damage_per_shot": 15,
-			"damage_per_magazine": 210
+			"damage_per_second": 62.4,
+			"damage_per_second_with_reload": 31.424460431654673,
+			"damage_per_shot": 15.6,
+			"damage_per_magazine": 218.4
 		},
 		"use_custom_crosshair_settings": true,
 		"custom_crosshair_settings": {
@@ -207308,7 +207316,7 @@
 		},
 		"weapon_info": {
 			"can_zoom": true,
-			"bullet_damage": 14.442,
+			"bullet_damage": 15.02,
 			"bullet_gravity_scale": 0,
 			"bullet_inherit_shooter_velocity_scale": 0,
 			"bullet_lifetime": 2,
@@ -207376,10 +207384,10 @@
 			"shots_per_second_with_reload": 1.7377567140600316,
 			"bullets_per_second": 2.6315789473684212,
 			"bullets_per_second_with_reload": 1.7377567140600316,
-			"damage_per_second": 38.00526315789474,
-			"damage_per_second_with_reload": 25.096682464454975,
-			"damage_per_shot": 14.442,
-			"damage_per_magazine": 158.862
+			"damage_per_second": 39.526315789473685,
+			"damage_per_second_with_reload": 26.101105845181674,
+			"damage_per_shot": 15.02,
+			"damage_per_magazine": 165.22
 		}
 	},
 	{
