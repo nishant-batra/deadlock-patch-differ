@@ -42886,10 +42886,10 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "-1.0",
 					"can_set_token_override": true,
 					"css_class": "cooldown",
-					"disable_value": "0",
+					"disable_value": "-1.0",
 					"scale_function": {
 						"class_name": "scale_function_ability_recharge_time",
 						"subclass_name": "scale_function_ability_recharge_time"
@@ -52134,7 +52134,7 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "2",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
 					"disable_value": "-1",
@@ -52336,10 +52336,6 @@
 						{
 							"name": "AbilityCharges",
 							"bonus": "3"
-						},
-						{
-							"name": "AbilityCooldownBetweenCharge",
-							"bonus": "2"
 						}
 					]
 				}
@@ -56994,7 +56990,7 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "0.1",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
 					"disable_value": "-1",
@@ -57146,10 +57142,6 @@
 						{
 							"name": "AbilityCharges",
 							"bonus": "3"
-						},
-						{
-							"name": "AbilityCooldownBetweenCharge",
-							"bonus": "0.1"
 						},
 						{
 							"name": "LifeDrainPerSecond",
@@ -59696,7 +59688,7 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "7",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
 					"disable_value": "-1",
@@ -59891,10 +59883,6 @@
 						{
 							"name": "AbilityCharges",
 							"bonus": "2"
-						},
-						{
-							"name": "AbilityCooldownBetweenCharge",
-							"bonus": "7"
 						}
 					]
 				},
@@ -62657,7 +62645,7 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "14",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
 					"disable_value": "-1",
@@ -62886,10 +62874,6 @@
 						{
 							"name": "AbilityCharges",
 							"bonus": "2"
-						},
-						{
-							"name": "AbilityCooldownBetweenCharge",
-							"bonus": "14"
 						}
 					]
 				}
@@ -80249,7 +80233,7 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "-1.0",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
 					"disable_value": "-1",
@@ -84890,7 +84874,7 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "5",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
 					"disable_value": "-1",
@@ -85077,10 +85061,6 @@
 						{
 							"name": "AbilityCharges",
 							"bonus": "2"
-						},
-						{
-							"name": "AbilityCooldownBetweenCharge",
-							"bonus": "5"
 						}
 					]
 				}
@@ -97039,10 +97019,10 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "-1.0",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
-					"disable_value": "0",
+					"disable_value": "-1.0",
 					"scale_function": {
 						"class_name": "scale_function_single_stat",
 						"subclass_name": "AbilityCooldownBetweenCharge_scale_function",
@@ -99952,10 +99932,10 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "-1.0",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
-					"disable_value": "0",
+					"disable_value": "-1.0",
 					"scale_function": {
 						"class_name": "scale_function_single_stat",
 						"subclass_name": "AbilityCooldownBetweenCharge_scale_function",
@@ -103238,7 +103218,7 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "-1.0",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
 					"disable_value": "-1",
@@ -111003,7 +110983,7 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "3",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
 					"disable_value": "-1",
@@ -111259,10 +111239,6 @@
 						{
 							"name": "AbilityCharges",
 							"bonus": "1"
-						},
-						{
-							"name": "AbilityCooldownBetweenCharge",
-							"bonus": "3"
 						}
 					]
 				}
@@ -116429,7 +116405,7 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "-1.0",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
 					"disable_value": "-1",
@@ -128007,7 +127983,7 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "-1.0",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
 					"disable_value": "-1",
@@ -130027,7 +130003,7 @@
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/upgrades/property_cast.png"
 				},
 				"AbilityCooldownBetweenCharge": {
-					"value": "0",
+					"value": "-1.0",
 					"can_set_token_override": true,
 					"css_class": "charge_cooldown",
 					"disable_value": "-2",
