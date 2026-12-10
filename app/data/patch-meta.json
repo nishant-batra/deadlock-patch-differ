@@ -1,9 +1,9 @@
 {
-	"clientVersion": 6891,
-	"versionDatetime": "2026-11-30T14:38:05",
-	"ingestedAt": "2026-12-01T23:01:25.856Z",
+	"clientVersion": 6905,
+	"versionDatetime": "2026-12-10T12:16:28",
+	"ingestedAt": "2026-12-10T22:31:06.695Z",
 	"window": {
-		"startBuild": 6871,
-		"startedAt": "2026-11-26T09:08:58"
+		"startBuild": 6905,
+		"startedAt": "2026-12-10T12:16:28"
 	}
 }
