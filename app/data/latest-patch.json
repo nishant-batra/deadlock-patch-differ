@@ -155109,11 +155109,7 @@
 					{
 						"name": "AbilityDuration",
 						"bonus": "0.75"
-					}
-				]
-			},
-			{
-				"property_upgrades": [
+					},
 					{
 						"name": "AbilityCooldown",
 						"bonus": "-20"
