@@ -1,5 +1,213 @@
 {
-	"added": [],
+	"added": [
+		{
+			"name": "upgrade_hand_warmers"
+		},
+		{
+			"name": "upgrade_icicle_rounds"
+		},
+		{
+			"name": "upgrade_stocking_stuffer"
+		},
+		{
+			"name": "upgrade_christmas_cracker"
+		},
+		{
+			"name": "upgrade_sleigh_bell"
+		},
+		{
+			"name": "upgrade_snowblind"
+		},
+		{
+			"name": "upgrade_boxing_day"
+		},
+		{
+			"name": "upgrade_yule_log"
+		},
+		{
+			"name": "upgrade_snow_shovel"
+		},
+		{
+			"name": "upgrade_naughty_list"
+		},
+		{
+			"name": "upgrade_new_years_countdown"
+		},
+		{
+			"name": "upgrade_two_turtle_doves"
+		},
+		{
+			"name": "upgrade_nutcracker"
+		},
+		{
+			"name": "upgrade_scrooges_ledger"
+		},
+		{
+			"name": "upgrade_secret_santa"
+		},
+		{
+			"name": "upgrade_deep_freeze_rounds"
+		},
+		{
+			"name": "upgrade_popgun"
+		},
+		{
+			"name": "upgrade_candy_cane_hook"
+		},
+		{
+			"name": "upgrade_to_all_a_good_night"
+		},
+		{
+			"name": "upgrade_snow_boots"
+		},
+		{
+			"name": "upgrade_charity_kettle"
+		},
+		{
+			"name": "upgrade_no_peeking"
+		},
+		{
+			"name": "upgrade_christmas_morning"
+		},
+		{
+			"name": "upgrade_spiked_eggnog"
+		},
+		{
+			"name": "upgrade_return_to_sender"
+		},
+		{
+			"name": "upgrade_warm_mittens"
+		},
+		{
+			"name": "upgrade_static_sweater"
+		},
+		{
+			"name": "upgrade_christmas_miracle"
+		},
+		{
+			"name": "upgrade_christmas_truce"
+		},
+		{
+			"name": "upgrade_ghost_of_christmas_past"
+		},
+		{
+			"name": "upgrade_long_winters_nap"
+		},
+		{
+			"name": "upgrade_ugly_sweater"
+		},
+		{
+			"name": "upgrade_dash_away_all"
+		},
+		{
+			"name": "upgrade_home_for_christmas"
+		},
+		{
+			"name": "upgrade_snow_angel"
+		},
+		{
+			"name": "upgrade_santas_suit"
+		},
+		{
+			"name": "upgrade_gingerbread_man"
+		},
+		{
+			"name": "upgrade_jolly_old_elf"
+		},
+		{
+			"name": "upgrade_santas_sleigh"
+		},
+		{
+			"name": "upgrade_mistletoe"
+		},
+		{
+			"name": "upgrade_eight_maids_a_milking"
+		},
+		{
+			"name": "upgrade_icicle_drop"
+		},
+		{
+			"name": "upgrade_jack_in_the_box"
+		},
+		{
+			"name": "upgrade_santas_workshop"
+		},
+		{
+			"name": "upgrade_gift_exchange"
+		},
+		{
+			"name": "upgrade_gift_of_the_magi"
+		},
+		{
+			"name": "upgrade_advent_calendar"
+		},
+		{
+			"name": "upgrade_christmas_snare"
+		},
+		{
+			"name": "upgrade_stroke_of_midnight"
+		},
+		{
+			"name": "upgrade_ghost_of_christmas_yet_to_come"
+		},
+		{
+			"name": "upgrade_ghost_of_christmas_present"
+		},
+		{
+			"name": "upgrade_second_helpings"
+		},
+		{
+			"name": "upgrade_star_of_wonder"
+		},
+		{
+			"name": "upgrade_letter_to_santa"
+		},
+		{
+			"name": "upgrade_rolling_snowball"
+		},
+		{
+			"name": "upgrade_north_wind"
+		},
+		{
+			"name": "upgrade_peppermint"
+		},
+		{
+			"name": "upgrade_wind_up_toy"
+		},
+		{
+			"name": "upgrade_sugar_cookie"
+		},
+		{
+			"name": "upgrade_snow_day"
+		},
+		{
+			"name": "upgrade_lump_of_coal"
+		},
+		{
+			"name": "upgrade_wish_you_were_here"
+		},
+		{
+			"name": "upgrade_white_elephant"
+		},
+		{
+			"name": "upgrade_white_elephant_gift"
+		},
+		{
+			"name": "upgrade_krampusnacht"
+		},
+		{
+			"name": "upgrade_shake_the_globe"
+		},
+		{
+			"name": "upgrade_not_a_snowman"
+		},
+		{
+			"name": "upgrade_six_geese_a_laying"
+		},
+		{
+			"name": "upgrade_six_geese_a_laying_hatched"
+		}
+	],
 	"removed": [],
 	"changed": []
 }
