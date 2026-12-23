@@ -54143,6 +54143,14 @@
 					"value": "60",
 					"css_class": "move_speed",
 					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/icons/icons/properties/move_speed.svg"
+				},
+				"BulletBlowAwayChance": {
+					"value": "50",
+					"css_class": "bullet_armor_up",
+					"icon": "https://assets-bucket.deadlock-api.com/assets-api-res/icons/icons/properties/armor_bullet_color.svg",
+					"tooltip_section": "active",
+					"tooltip_is_elevated": false,
+					"tooltip_is_important": false
 				}
 			},
 			"tooltip_sections": [
@@ -54162,6 +54170,7 @@
 					"section_attributes": [
 						{
 							"properties": [
+								"BulletBlowAwayChance",
 								"AbilityDuration",
 								"ConeRange",
 								"AbilityCooldown"
