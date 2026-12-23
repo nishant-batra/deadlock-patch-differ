@@ -31,6 +31,7 @@ import { mergeHotfix, toHotfixChanges } from "../app/lib/hotfix";
 import { patchNotification } from "../app/lib/patchNotification";
 import { isNewPatch } from "../app/lib/patchWindow";
 import { ABILITY_SLOTS, WEAPON_SLOT } from "../app/lib/roster";
+import { isDerivedSeasonalItem } from "../app/lib/seasonalItems";
 import type {
 	Hero,
 	Hotfix,
@@ -160,14 +161,16 @@ async function fetchJson<T>(url: string): Promise<T> {
 
 /**
  * The same filter the UI uses. Excludes hero abilities (they have a `hero`
- * field) and Street Brawl items (`item_tier === 5`), which must never appear.
+ * field), Street Brawl items (`item_tier === 5`), and derived seasonal
+ * sub-items (shared-icon transforms that aren't separate Broker offerings).
  */
 const isShopItem = (item: Json) =>
 	!Object.hasOwn(item, "hero") &&
 	Boolean(item.item_slot_type) &&
 	Boolean(item.shopable) &&
 	Boolean(item.item_tier) &&
-	(item.item_tier as number) < 5;
+	(item.item_tier as number) < 5 &&
+	!isDerivedSeasonalItem(item as unknown as Pick<Item, "class_name">);
 
 function buildItemsView(items: Json[], heroes: Json[]) {
 	const heroAbilityClasses = new Set(
@@ -430,15 +433,22 @@ async function ingest() {
 		newPatch || !currentWindow
 			? { startBuild: client_version, startedAt: version_datetime }
 			: currentWindow;
+	const sameAsPatchBuild =
+		currentWindow !== undefined &&
+		client_version === currentWindow.startBuild;
 	const hotfixTo =
-		hasVisibleChanges && !newPatch ? patchWindow.startBuild : undefined;
+		hasVisibleChanges && !newPatch && !sameAsPatchBuild
+			? patchWindow.startBuild
+			: undefined;
 	console.log(
 		`  build ${client_version}: ` +
 			(newPatch
 				? "new patch"
 				: hotfixTo
 					? `hotfix to ${hotfixTo}`
-					: "nothing visible changed"),
+					: sameAsPatchBuild
+						? "same build as patch (not recorded as hotfix)"
+						: "nothing visible changed"),
 	);
 
 	// Hero and shop-item names, used to strip balance lines out of an unheaded

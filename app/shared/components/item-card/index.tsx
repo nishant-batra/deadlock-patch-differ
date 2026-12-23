@@ -1,5 +1,6 @@
 ﻿import clsx from "clsx";
 import type { Ref } from "react";
+import { displayItemName, isSeasonalItem } from "#/lib/seasonalItems";
 import { statusEffectDurations } from "#/lib/statusEffects";
 import CutFrame from "#/shared/components/cut-frame";
 import PropertyList from "#/shared/components/property-list";
@@ -33,13 +34,15 @@ export default function ItemCard({
 	ref?: Ref<HTMLSpanElement>;
 }) {
 	const {
-		name,
 		item_slot_type,
+		item_tier,
 		shop_image_webp,
 		properties: allProperties,
 		cost,
 		tooltip_sections,
 	} = item;
+	const seasonal = isSeasonalItem(item);
+	const displayName = displayItemName(item);
 	const colors = colorsFor(item_slot_type);
 
 	// Every changed property key with a chip gets its delta rendered there
@@ -125,8 +128,14 @@ export default function ItemCard({
 					className="flex flex-col p-2.5"
 					style={{ background: colors.primary }}
 				>
-					<p className="font-extrabold">{name}</p>
-					<p className="font-medium text-green-200">{cost}</p>
+					<p className="font-extrabold">{displayName}</p>
+					<p className="font-medium text-green-200">
+						{seasonal
+							? item_tier
+								? `Free · Tier ${item_tier}`
+								: "Free"
+							: cost}
+					</p>
 				</div>
 				<img
 					src={shop_image_webp}
@@ -134,7 +143,7 @@ export default function ItemCard({
 					height={80}
 					loading="lazy"
 					className="cut-double mx-auto mt-2 [--cut:var(--cut-md)]"
-					alt={name}
+					alt={displayName}
 				/>
 
 				{(deltaRows.length > 0 || stripTextChanges.length > 0) && (

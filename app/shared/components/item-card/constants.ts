@@ -23,6 +23,12 @@ export const NEUTRAL: Record<string, string> = {
 	highlight: "#2A2A36",
 };
 
+export const HOLIDAY_COLORS: Record<string, string> = {
+	primary: "#4A8CB8",
+	description: "#233645",
+	highlight: "#172530",
+};
+
 export const colorsFor = (slot: ItemSlotType | undefined) =>
 	(slot && COLOR_MAP[slot]) || NEUTRAL;
 

@@ -10,6 +10,7 @@ import {
 	resolvePrefix,
 	shouldAppendPostfix,
 } from "#/shared/utils/statFormatting";
+import { humaniseStatKey } from "#/shared/utils/statLabels";
 import type { ImportantPropertiesWithIcon, Item } from "#/types";
 import StatusChip from "./status-chip";
 
@@ -77,6 +78,7 @@ export default function PropertyList({
 					negative_attribute,
 					tooltip_section,
 				} = displayProperty;
+				const displayLabel = label ?? humaniseStatKey(property);
 				const importantPropertyWithIcon = importantPropertiesWithIcon?.find(
 					({ name }) => name === property,
 				);
@@ -119,7 +121,7 @@ export default function PropertyList({
 								(tooltip_is_important && icon) || importantPropertyIcon,
 							) && (
 								<img
-									alt={label}
+									alt={displayLabel}
 									src={icon ?? importantPropertyIcon}
 									width={20}
 									height={20}
@@ -139,7 +141,7 @@ export default function PropertyList({
 									<b
 										className={toneOfDeltaRow({
 											id: property,
-											label: label ?? property,
+											label: displayLabel,
 											kind: "stat",
 											old: previousValue,
 											new: value,
@@ -178,7 +180,7 @@ export default function PropertyList({
 								tooltip_is_elevated && "font-bold",
 							)}
 						>
-							{label}
+							{displayLabel}
 						</span>
 						{Boolean(
 							(isConditional && tooltip_is_important) ||

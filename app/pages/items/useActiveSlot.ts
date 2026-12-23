@@ -1,7 +1,5 @@
 import { useCallback, useRef, useState } from "react";
-import { itemTypes } from "#/shared/components/item-card/constants";
 import { stickyBarRef } from "#/shared/utils/stickyBarRef";
-import type { ItemSlotType } from "#/types";
 
 /** Whether jumping to `section` will actually scroll the page - false when
  * it's already in place, or when the page can't move that way (a section near
@@ -28,8 +26,10 @@ function willScrollTo(section: HTMLElement) {
  * updates are ignored until the smooth scroll ends - otherwise Weapon ->
  * Vitality would flash Spirit on the way past.
  */
-export function useActiveSlot() {
-	const [active, setActive] = useState<ItemSlotType>(itemTypes[0]);
+export function useActiveSlot(sectionIds: string[]) {
+	const [active, setActive] = useState<string>(sectionIds[0] ?? "");
+	const idsRef = useRef(sectionIds);
+	idsRef.current = sectionIds;
 	// Set while a clicked tab's scroll is in flight; aborting it removes that
 	// hold's listeners.
 	const hold = useRef<AbortController | null>(null);
@@ -53,7 +53,7 @@ export function useActiveSlot() {
 				(entries) => {
 					if (hold.current) return;
 					for (const { isIntersecting, target } of entries) {
-						if (isIntersecting) setActive(target.id as ItemSlotType);
+						if (isIntersecting) setActive(target.id);
 					}
 				},
 				{
@@ -62,8 +62,8 @@ export function useActiveSlot() {
 			);
 			// Sections render in the same commit as the bar, so they're in the
 			// DOM by the time React attaches this ref.
-			for (const type of itemTypes) {
-				const section = document.getElementById(type);
+			for (const id of idsRef.current) {
+				const section = document.getElementById(id);
 				if (section) observer.observe(section);
 			}
 		};
@@ -83,11 +83,11 @@ export function useActiveSlot() {
 		};
 	}, []);
 
-	const select = (type: ItemSlotType) => {
+	const select = (id: string) => {
 		hold.current?.abort();
 		hold.current = null;
-		setActive(type);
-		const section = document.getElementById(type);
+		setActive(id);
+		const section = document.getElementById(id);
 		// Hold only when a scroll will happen and `scrollend` will end it -
 		// otherwise nothing would ever release the hold. Without `scrollend`
 		// (Safari < 26) the fill may flicker past the middle section.

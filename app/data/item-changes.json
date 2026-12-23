@@ -190,9 +190,6 @@
 			"name": "upgrade_white_elephant"
 		},
 		{
-			"name": "upgrade_white_elephant_gift"
-		},
-		{
 			"name": "upgrade_krampusnacht"
 		},
 		{
@@ -203,9 +200,6 @@
 		},
 		{
 			"name": "upgrade_six_geese_a_laying"
-		},
-		{
-			"name": "upgrade_six_geese_a_laying_hatched"
 		}
 	],
 	"removed": [],

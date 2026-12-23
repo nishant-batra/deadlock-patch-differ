@@ -1,18 +1,1 @@
-{
-	"builds": [
-		6938
-	],
-	"builtAt": "2026-12-22T13:49:40",
-	"before": {
-		"item/upgrade_north_wind/active/row/BulletBlowAwayChance": null
-	},
-	"after": {
-		"item/upgrade_north_wind/active/row/BulletBlowAwayChance": {
-			"label": "Bullet Blow Away Chance",
-			"value": "50",
-			"prefix": "",
-			"postfix": "",
-			"conditional": false
-		}
-	}
-}
+null

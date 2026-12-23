@@ -16,7 +16,8 @@
 			"!**/app/routeTree.gen.ts",
 			"!**/app/styles.css",
 			"!**/app/mock.json",
-			"!**/app/data/**"
+			"!**/app/data/**",
+			"!!**/.claude/**"
 		]
 	},
 	"css": {
